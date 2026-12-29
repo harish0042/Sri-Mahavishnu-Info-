@@ -1,15 +1,19 @@
+
 {
+  "id": "/",
   "name": "Sri Mahavishnu Info",
   "short_name": "Mahavishnu",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#4a148c",
+  "background_color": "#fbfaf5",
+  "theme_color": "#315b42",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/harish0042/Sri-Mahavishnu-Info-/main/logo%20with%203d%20mockup%20(1).jpg",
       "sizes": "512x512",
-      "type": "image/jpeg"
+      "type": "image/jpeg",
+      "purpose": "any"
     }
   ]
 }
